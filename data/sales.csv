@@ -1,0 +1,7 @@
+
+order_id;date;customer_id;category;product;quantity;unit_price;status
+1;2026-01-05;101;Eletronicos;Mouse;2;50,00;Concluido
+2;2026-01-08;102;Informatica;Teclado;1;120,00;Concluido
+3;2026-01-12;103;Eletronicos;Monitor;1;800,00;Cancelado
+4;2026-02-03;101;Informatica;Notebook;1;3500,00;Concluido
+5;2026-02-10;104;Eletronicos;Fone;2;150,00;Concluido
